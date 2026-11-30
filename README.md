@@ -1,6 +1,6 @@
 <div align="center">
 
-# Jeremi Carose
+# Jeremic Arose 
 
 ### Backend · Payments Infrastructure · Developer Tooling Engineer
 
